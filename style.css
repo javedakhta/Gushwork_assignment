@@ -125,7 +125,9 @@ hr {
   color: #333;
   font-weight: 500;
 }
-
+.width-50 {
+  width: 50%;
+}
 /* ================= HERO ================= */
 .product-hero {
   display: grid;
@@ -576,7 +578,12 @@ tr:hover {
   margin-bottom: 50px;
   position: relative;
 }
-
+.mobile-nav {
+  display: none;
+}
+.desktop-nav {
+  display: flex;
+}
 /* The connecting line behind buttons */
 .process-nav::before {
   content: "";
@@ -1058,138 +1065,740 @@ tr:hover {
 }
 
 /* ================= RESPONSIVE ================= */
-@media (max-width: 992px) {
+
+/* ================= RESPONSIVE ADDITIONS ================= */
+
+/* Screen size up to 1080px (small desktops / large tablets) */
+@media (max-width: 1080px) {
+  .container {
+    width: 90%;
+  }
+
+  .section-title {
+    font-size: 42px;
+  }
+
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .tech-specs {
+    padding: 60px;
+  }
+
+  .features {
+    padding: 60px;
+  }
+
   .features__grid {
-    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .process-section {
+    margin: 40px 20px;
+    padding: 30px;
+  }
+
+  .footer-grid {
+    gap: 30px;
+    margin: 40px;
+  }
+
+  .footer-top-card {
+    margin: 40px;
+    padding: 25px 40px;
+  }
+
+  .contact-banner {
+    margin: 40px 20px;
+    padding: 40px;
+    gap: 40px;
+  }
+
+  .content-left h2 {
+    font-size: 36px;
   }
 }
 
-@media (max-width: 768px) {
+/* Screen size up to 800px (tablets and large phones) */
+@media (max-width: 800px) {
+  body {
+    line-height: 1.5;
+  }
+  .width-50 {
+    width: 100%;
+  }
+  .container {
+    width: 92%;
+  }
+
+  .section-title {
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+
+  /* Header & Nav */
+  .main-nav {
+    padding: 12px 0;
+  }
+
+  .nav__menu {
+    gap: 20px;
+  }
+
+  .nav__menu a {
+    font-size: 14px;
+  }
+
+  /* Hero Section */
   .product-hero {
     grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 0;
+  }
+
+  .breadcrumb {
+    margin: 15px 0;
+  }
+
+  .hero__title {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .hero__thumb {
+    width: 70px;
+  }
+
+  .hero__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  /* Brand Strip */
+  .strip-logos {
+    gap: 20px;
+  }
+
+  .strip-logos img {
+    width: 100px;
+  }
+
+  /* Tech Specs */
+  .tech-specs {
+    padding: 40px 20px;
+  }
+
+  table {
+    margin: 1rem 0;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  th,
+  td {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  /* Features */
+  .features {
+    padding: 40px 20px;
+  }
+
+  .features__grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .feature-card {
+    padding: 16px;
+  }
+
+  /* Applications Carousel */
+  .applications {
+    padding: 50px 0;
+  }
+
+  .application-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .cards-flex {
+    gap: 16px;
+    padding: 0 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .card {
+    flex: 0 0 280px;
+    scroll-snap-align: start;
+  }
+
+  .card-overlay h3 {
+    font-size: 18px;
+  }
+
+  .nav-buttons {
+    display: none;
+  }
+
+  /* Process Section */
+  .process-section {
+    margin: 30px 16px;
+    padding: 24px;
+  }
+
+  .process-nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+  .mobile-nav {
+    display: flex;
+  }
+  .desktop-nav {
+    display: none;
+  }
+  .process-nav::before {
+    display: none;
+  }
+
+  .step-btn {
+    min-width: auto;
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+
+  .process-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .process-header {
+    margin-top: 20px;
+  }
+
+  /* Portfolio Cards */
+  .Portfolio {
+    padding: 30px 16px;
+  }
+
+  .portfolio-cards-flex {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 16px;
+  }
+
+  .Portfolio-card {
+    width: auto;
+    padding: 20px;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    flex: 0 0 300px;
+    padding: 25px;
+  }
+
+  /* Download Box */
+  .download-box {
+    margin: 20px;
+  }
+
+  .download-item {
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 25px;
+    margin: 0 16px;
+  }
+
+  .form-container {
+    min-width: 100%;
+  }
+
+  /* Contact Banner */
+  .contact-banner {
+    flex-direction: column;
+    padding: 30px 24px;
+    margin: 30px 16px;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .content-left h2 {
+    font-size: 32px;
+  }
+
+  .form-card {
+    max-width: 100%;
+    padding: 30px;
+  }
+
+  /* Footer */
+  .footer-container {
+    padding: 40px 16px 0;
+  }
+
+  .footer-top-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    margin: 20px 0 40px;
+    padding: 24px;
+  }
+
+  .branding-text {
+    text-align: center;
+    font-size: 18px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 30px;
+    margin: 30px 0;
+  }
+
+  .footer-col h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+  }
+
+  .footer-col p {
+    font-size: 13px;
+  }
+
+  .social-icons {
+    margin-top: 15px;
+    padding-top: 15px;
+  }
+
+  .footer-bottom {
+    padding: 20px 16px;
+  }
+
+  .bottom-flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .bottom-links a {
+    margin: 0 15px;
+  }
+
+  /* Modal Responsive */
+  .modal-card,
+  .brochure-card {
+    max-width: 90%;
+    margin: 0 16px;
+  }
+
+  .phone-group {
+    flex-wrap: wrap;
+  }
+  .strip-logos {
+    flex-wrap: nowrap; /* Prevent wrapping to next line */
+    overflow-x: auto; /* Allow horizontal scroll if needed */
+    justify-content: flex-start; /* Align logos to the left when scrolling */
+    gap: 20px; /* Consistent spacing */
+    padding-bottom: 10px; /* Space for scrollbar (optional) */
+  }
+}
+
+/* Screen size up to 360px (small mobile devices) */
+@media (max-width: 360px) {
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  /* Hero */
+  .product-hero {
+    padding: 30px 0;
+    gap: 20px;
+  }
+
+  .breadcrumb {
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .hero__title {
+    font-size: 22px;
+  }
+
+  .hero__features li {
+    font-size: 13px;
+    padding-left: 25px;
+  }
+
+  li::before {
+    width: 14px;
+    height: 14px;
+  }
+
+  .hero__price-box {
+    padding: 12px;
+  }
+
+  .meta {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .price {
+    font-size: 16px;
   }
 
   .hero__actions {
     flex-direction: column;
+    gap: 10px;
   }
 
-  .cta-form {
-    flex-direction: column;
+  .hero__thumb {
+    width: 55px;
   }
-}
 
-@media (max-width: 480px) {
+  /* Brand Strip */
+  .brand-strip {
+    padding: 25px 0;
+  }
+
+  .strip-logos img {
+    width: 75px;
+  }
+
+  /* Tech Specs */
+  .tech-specs {
+    padding: 30px 16px;
+  }
+
+  th,
+  td {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  /* Features */
+  .features {
+    padding: 30px 16px;
+  }
+
   .features__grid {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
 
-  .nav__menu {
-    display: none;
+  .feature-card {
+    padding: 14px;
+  }
+
+  .feature-card p {
+    font-size: 12px;
+  }
+
+  /* Applications */
+  .applications {
+    padding: 30px 0;
+  }
+
+  .cards-flex {
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  .card {
+    flex: 0 0 240px;
+  }
+
+  .card-overlay {
+    padding: 15px;
+  }
+
+  .card-overlay h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+
+  .card-overlay p {
+    font-size: 11px;
+  }
+
+  /* Process */
+  .process-section {
+    padding: 20px;
+    margin: 20px 12px;
+  }
+
+  .step-btn {
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+
+  .process-header h2 {
+    font-size: 24px;
+  }
+
+  .feature-list li {
+    font-size: 13px;
+  }
+
+  /* Portfolio */
+  .Portfolio {
+    padding: 20px 12px;
+  }
+
+  .portfolio-cards-flex {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .Portfolio-card {
+    padding: 16px;
+  }
+
+  .btn--Learn {
+    margin: 8px;
+    font-size: 12px;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    flex: 0 0 260px;
+    padding: 20px;
+  }
+
+  .testimonial-text {
+    font-size: 12px;
+    margin-bottom: 25px;
+  }
+
+  .quote-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+
+  .avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .author-name {
+    font-size: 13px;
+  }
+
+  .author-title {
+    font-size: 11px;
+  }
+
+  /* FAQ */
+  .faq {
+    padding: 40px 0;
+  }
+
+  .faq__question {
+    font-size: 14px;
+    padding-right: 40px;
+  }
+
+  .faq__question::after {
+    width: 26px;
+    height: 26px;
+    background-size: 12px;
+  }
+
+  .faq__answer {
+    font-size: 13px;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    padding: 20px;
+    margin: 0 12px;
+  }
+
+  .cta-banner h3 {
+    font-size: 18px;
+  }
+
+  .email-input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  /* Contact Banner */
+  .contact-banner {
+    padding: 24px 16px;
+    margin: 20px 12px;
+    border-radius: 24px;
+  }
+
+  .content-left h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  .contact-divider {
+    margin: 20px 0;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .form-input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .phone-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .country-code {
+    flex: auto;
+  }
+
+  .submit-btn {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  /* Footer */
+  .footer-container {
+    padding: 30px 12px 0;
+  }
+
+  .footer-top-card {
+    padding: 20px;
+    margin: 15px 0 30px;
+  }
+
+  .branding-text {
+    font-size: 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 20px 0;
+  }
+
+  .footer-col h4 {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .footer-col p {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .social-icons {
+    gap: 12px;
+  }
+
+  .footer-bottom {
+    padding: 16px;
+  }
+
+  .bottom-flex {
+    font-size: 11px;
+  }
+
+  .bottom-links a {
+    margin: 0 10px;
+    font-size: 11px;
+  }
+
+  /* Modals */
+  .modal-header,
+  .brochure-header {
+    padding: 15px 20px;
+  }
+
+  .modal-body,
+  .brochure-body {
+    padding: 20px;
+  }
+
+  .modal-footer,
+  .brochure-footer {
+    padding: 12px 20px;
+  }
+
+  .form-input,
+  .brochure-input {
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+
+  .submit-form-btn,
+  .download-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .close-btn,
+  .close-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+  }
+  .width-50 {
+    width: 100%;
   }
 }
 
-.brochure-modal-overlay {
-  display: none;
-  position: fixed;
-  z-index: 10000;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.4);
-  backdrop-filter: blur(5px);
-  justify-content: center;
-  align-items: center;
-}
+/* Additional refinements for very small devices */
+@media (max-width: 320px) {
+  .hero__thumb {
+    width: 45px;
+  }
 
-/* Modal Container */
-.brochure-card {
-  background: white;
-  width: 100%;
-  max-width: 450px;
-  border-radius: 12px;
-  overflow: hidden;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-}
+  .card {
+    flex: 0 0 220px;
+  }
 
-/* Header Section */
-.brochure-header {
-  padding: 20px 25px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #f1f5f9;
-}
+  .step-btn {
+    padding: 4px 10px;
+    font-size: 10px;
+  }
 
-.brochure-header h3 {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 600;
-  color: #1e293b;
-}
-
-.close-icon {
-  cursor: pointer;
-  font-size: 18px;
-  color: #94a3b8;
-  border: 1px solid #e2e8f0;
-  width: 24px;
-  height: 24px;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.2s;
-}
-
-/* Body / Form Section */
-.brochure-body {
-  padding: 25px;
-}
-
-.input-label {
-  display: block;
-  font-size: 12px;
-  font-weight: 600;
-  color: #64748b;
-  margin-bottom: 8px;
-}
-
-.brochure-input {
-  width: 100%;
-  padding: 12px;
-  margin-bottom: 20px;
-  border: 1px solid #e2e8f0;
-  border-radius: 6px;
-  font-size: 14px;
-  box-sizing: border-box;
-  outline: none;
-}
-
-.brochure-input::placeholder {
-  color: #cbd5e1;
-}
-
-/* Footer Section */
-.brochure-footer {
-  padding: 15px 25px;
-  background-color: #f8fafc;
-  text-align: right;
-}
-
-.download-btn {
-  background-color: #dee2e6; /* Light grey disabled-look from image */
-  color: #adb5bd;
-  border: none;
-  padding: 10px 24px;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: not-allowed;
-  transition: all 0.2s;
-}
-
-/* Active state for the button when form is filled */
-.download-btn.active {
-  background-color: #2b3a8f;
-  color: white;
-  cursor: pointer;
+  .testimonial-card {
+    flex: 0 0 240px;
+  }
+  .width-50 {
+    width: 100%;
+  }
 }
